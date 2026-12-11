@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "bufferbloat-comparison-audit",
+  "title": "Bufferbloat Comparison Audit",
+  "summary": "Compare idle and loaded round-trip latency samples to quantify extra delay, packet loss and measurement coverage.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py input.json",
+    "inputs": "Idle, download-loaded and upload-loaded arrays of nonnegative RTT milliseconds or null for loss, plus minimum successful sample count.",
+    "outputs": "Per-phase sample count, losses, median, nearest-rank p95 and loaded-minus-idle delays with a sufficiency flag.",
+    "documentation": "README.md",
+    "limitations": "Offline comparison of supplied observations, not active traffic generation or a standardized bufferbloat grade. Results depend on comparable probe targets, sampling intervals and test conditions. Negative excess latency is retained; missing phases are not treated as zero delay."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "bufferbloat",
+    "latency",
+    "network-performance",
+    "speedtest",
+    "packet-loss",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Bufferbloat",
+    "#Latency",
+    "#NetworkPerformance",
+    "#Speedtest",
+    "#PacketLoss",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Compare idle and loaded round-trip latency samples to quantify extra delay, packet loss and measurement coverage. Inputs: Idle, download-loaded and upload-loaded arrays of nonnegative RTT milliseconds or null for loss, plus minimum successful sample count. Outputs: Per-phase sample count, losses, median, nearest-rank p95 and loaded-minus-idle delays with a sufficiency flag. Limits: Offline comparison of supplied observations, not active traffic generation or a standardized bufferbloat grade. Results depend on comparable probe targets, sampling intervals and test conditions. Negative excess latency is retained; missing phases are not treated as zero delay.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}
